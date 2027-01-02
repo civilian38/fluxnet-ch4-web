@@ -43,7 +43,7 @@ const MultiVariableSelector = ({ selectedFields, onToggleField, onRemoveField })
                                     placeholder="변수명 또는 카테고리 검색..." 
                                     value={searchTerm} 
                                     onChange={(e) => setSearchTerm(e.target.value)}
-                                    style={{ border: 'none', outline: 'none', width: '100%', fontSize: '14px', backgroundColor: 'transparent' }}
+                                    style={{ border: 'none', outline: 'none', width: '100%', fontSize: '14px', color: '#08060d', backgroundColor: 'transparent' }}
                                 />
                             </div>
                             <div style={{ maxHeight: '260px', overflowY: 'auto', padding: '8px 0' }}>

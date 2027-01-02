@@ -15,7 +15,7 @@ const SubChartItem = ({ data, fieldMeta, onRemove }) => {
             animation: 'slideDown 0.3s cubic-bezier(0.16, 1, 0.3, 1)' 
         }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px' }}>
-                <h3 style={{ margin: 0, fontSize: '15px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <h3 style={{ margin: 0, fontSize: '15px', color: '#08060d', display: 'flex', alignItems: 'center', gap: '8px' }}>
                     <div style={{ width: '12px', height: '12px', borderRadius: '50%', backgroundColor: fieldMeta.color }}></div>
                     {fieldMeta.name} 
                     <span style={{ color: '#6b6375', fontSize: '13px', fontWeight: 'normal' }}>

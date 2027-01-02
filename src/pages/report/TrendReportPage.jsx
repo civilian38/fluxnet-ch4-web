@@ -84,7 +84,7 @@ const TrendReportPage = () => {
                         <ArrowLeft size={24} color="#08060d" />
                     </button>
                     <div>
-                        <h1 style={{ margin: 0, fontSize: '24px' }}>{locationInfo ? locationInfo.name : '로딩 중...'} <span style={{ fontSize: '16px', color: '#6b6375', fontWeight: 'normal' }}>상세 리포트</span></h1>
+                        <h1 style={{ margin: 0, fontSize: '24px', color: '#08060d' }}>{locationInfo ? locationInfo.name : '로딩 중...'} <span style={{ fontSize: '16px', color: '#6b6375', fontWeight: 'normal' }}>상세 리포트</span></h1>
                     </div>
                 </div>
                 <DateRangeSelector 
@@ -110,7 +110,7 @@ const TrendReportPage = () => {
                 ) : (
                     <>
                         <section style={{ backgroundColor: '#fff', padding: '24px', borderRadius: '12px', boxShadow: '0 4px 6px -1px rgba(0,0,0,0.1)', marginBottom: '24px' }}>
-                            <h2 style={{ fontSize: '18px', marginTop: 0, marginBottom: '20px' }}>메탄 (CH4) 예측 트렌드</h2>
+                            <h2 style={{ fontSize: '18px', marginTop: 0, marginBottom: '20px', color: '#08060d' }}>메탄 (CH4) 예측 트렌드</h2>
                             <MainTrendChart data={trendData} />
                         </section>
 
