@@ -77,6 +77,7 @@ const MapContainerComponent = ({
                 <TileLayer
                     url={`https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png?key=${cartoKey}`}
                     attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
+                    referrerPolicy="strict-origin-when-cross-origin"
                 />
                 <MapInitializer onBoundsChange={onBoundsChange} />
                 <MapEventHandler onUserMove={onUserMove} onBoundsChange={onBoundsChange} />
